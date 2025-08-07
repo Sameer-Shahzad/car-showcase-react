@@ -1,0 +1,78 @@
+.hero{
+    margin-left: 65px;
+}
+
+.hero-text {
+    color: white;
+    font-size: 3.6rem;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.up {
+    margin-top: 15px;
+}
+
+.hero-explore {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:5px;
+    padding-left:15px;
+    background-color: white;
+    font-size: 1.1rem;
+    color: rgb(60, 58, 58);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 270px;
+    border-radius: 100px;
+    cursor: pointer;
+    margin-top: 80px;
+    gap: 30px;
+}
+
+.arrowimg {
+    height: 60px;
+}
+
+.hero-dot-play {
+    display: flex;
+    margin-top: 80px;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 80px;
+}
+
+.hero-dots {
+    display: flex;
+    font-size: 2.5rem;
+    color: white;
+    gap: 40px;
+    cursor: pointer;
+    
+}
+
+.text {
+    color: white;
+}
+
+.hero-play {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: large;
+}
+
+.hero-play img {
+    height: 70px;
+    cursor: pointer;
+}
+
+
+
+.hero-dot {
+    color: rgb(255, 255, 255);
+}
+
+.hero-dot.orange {
+    color: orangered;
+}
